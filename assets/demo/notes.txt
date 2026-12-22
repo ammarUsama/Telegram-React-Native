@@ -1,0 +1,2 @@
+Fictional course project notes.
+Review chat layout and local navigation.
